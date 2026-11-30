@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مدخراتي</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_division">Divide</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="home_subtitle">Your salary, your plan, your savings — all in one place.</string>
+    <string name="welcome_back">Welcome back,</string>
+    <string name="setup_title">Let\'s set up your salary</string>
+    <string name="setup_body">Enter your monthly income first, then divide it over the days of the month.</string>
+    <string name="setup_button">Enter my income</string>
+    <string name="monthly_income">Monthly income</string>
+    <string name="spent_this_month">Spent this month</string>
+    <string name="remaining">Remaining</string>
+    <string name="spent_today">Spent today</string>
+    <string name="daily_amount">Daily amount</string>
+    <string name="savings">Savings</string>
+    <string name="savings_hint">Your savings target for this month.</string>
+    <string name="month_by_category">This month by category</string>
+    <string name="today_expenses">Today\'s expenses</string>
+    <string name="add_expense">Add expense</string>
+
+    <string name="income_title">Monthly income</string>
+    <string name="income_hint">Enter your monthly income in any currency. You can change the currency at any time.</string>
+    <string name="choose_currency">Choose currency</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved ✓</string>
+
+    <string name="division_title">Divide your salary</string>
+    <string name="division_hint">Type the exact amount for savings, needs and shopping. The daily amount is what is left of your income. The percentage is shown only as a small hint.</string>
+    <string name="needs">Needs</string>
+    <string name="shopping">Shopping</string>
+    <string name="daily_spending">Daily spending</string>
+    <string name="daily_pool">Daily pool for the month</string>
+    <string name="days_in_month">Days in this month</string>
+    <string name="save_division">Save division</string>
+    <string name="apply_daily_to_planner">Apply daily amount to the planner</string>
+    <string name="over_income_warning">Warning: savings + needs + shopping are more than your income. Reduce one of the amounts.</string>
+
+    <string name="planner_title">Daily planner</string>
+    <string name="planner_hint">Plan how much you will spend on each day of the month. Tick days to work on them together, set one amount for all days at once, or adjust a single day.</string>
+    <string name="suggested_daily">Suggested daily amount</string>
+    <string name="amount_for_all_days">Amount for all days</string>
+    <string name="apply_all">Apply to all</string>
+    <string name="applied_all_days">Applied to all days of the month ✓</string>
+    <string name="use_division_daily">Use the daily amount from the division</string>
+    <string name="distribute_remaining">Distribute the rest evenly</string>
+    <string name="planned">Planned</string>
+    <string name="spent">Spent</string>
+    <string name="year">Year</string>
+    <string name="days">days</string>
+    <string name="color_legend">Day colors — same amount, same color</string>
+    <string name="select_all">Select all</string>
+    <string name="delete_selected_days">Delete selected days</string>
+    <string name="checked_days_count">Checked days</string>
+    <string name="locked">Locked</string>
+    <string name="edit">Edit</string>
+    <string name="set_amount">Set amount</string>
+    <string name="save_and_lock">Save and lock</string>
+
+    <string name="expenses_title">Daily expenses</string>
+    <string name="today">Today</string>
+    <string name="category">Category</string>
+    <string name="selected_category">Selected category</string>
+    <string name="amount">Amount</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="expense_target_single">This expense goes to:</string>
+    <string name="expense_target_checked">This expense will be added to these checked days:</string>
+    <string name="select_all_today">Select all today</string>
+    <string name="delete_selected">Delete selected</string>
+    <string name="selected_count">Selected</string>
+    <string name="save_edit">Save edit</string>
+
+    <string name="cat_needs">Needs</string>
+    <string name="cat_breakfast">Breakfast</string>
+    <string name="cat_lunch">Lunch</string>
+    <string name="cat_dinner">Dinner</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_other">Other expenses</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="current_language">Current language</string>
+    <string name="current_currency">Current currency</string>
+    <string name="about_title">About the app</string>
+    <string name="about_body">Modakharati works fully offline. All your data is stored only on your device — no servers. Login is optional: you can use the app as a guest, or sign in with a name and email to show your name in the app.</string>
+    <string name="login_title">Login (optional)</string>
+    <string name="login_hint">Login is not required. Continue as a guest and all features stay open.</string>
+    <string name="logged_in_as">Logged in as</string>
+    <string name="logout">Log out</string>
+    <string name="login">Log in</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="continue_as_guest">Or continue as a guest — no account needed.</string>
+    <string name="danger_zone">Danger zone</string>
+    <string name="clear_this_month">Clear this month only</string>
+    <string name="clear_month_confirm">Delete all expenses and plans of this month only?</string>
+    <string name="reset_data">Delete all my data</string>
+    <string name="reset_confirm">Are you sure? This deletes your income, expenses and plans from this device, for all months and years.</string>
+    <string name="yes_delete">Yes, delete</string>
+    <string name="cancel">Cancel</string>
+</resources>
