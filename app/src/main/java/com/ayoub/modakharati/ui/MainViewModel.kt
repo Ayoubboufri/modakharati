@@ -79,20 +79,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         budgetDao.getForMonth(monthKey(ym))
     }.stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
-    val monthByCategory: StateFlow<Map<String, Double>> = selectedYearMonth.flatMapLatest { ym ->
-        val key = monthKey(ym)
-        combine(
-            expenseDao.getTotalForCategoryInMonth("needs", key),
-            expenseDao.getTotalForCategoryInMonth("breakfast", key),
-            expenseDao.getTotalForCategoryInMonth("lunch", key),
-            expenseDao.getTotalForCategoryInMonth("dinner", key),
-            expenseDao.getTotalForCategoryInMonth("shopping", key),
-            expenseDao.getTotalForCategoryInMonth("other", key)
-        ) { needs, breakfast, lunch, dinner, shopping, other ->
-            mapOf(
-                "needs" to needs, "breakfast" to breakfast, "lunch" to lunch,
-                "dinner" to dinner, "shopping" to shopping, "other" to other
-            )
+    val monthByCategory: StateFlow<Map<String, Double>> = monthExpenses.map { list ->
+        com.ayoub.modakharati.data.ExpenseCategory.ALL.associateWith { cat ->
+            list.filter { it.category == cat }.sumOf { it.amount }
         }
     }.stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
 
