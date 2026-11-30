@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مدخراتي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_division">تقسيم</string>
+    <string name="nav_planner">المخطط</string>
+    <string name="nav_expenses">المصاريف</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="home_subtitle">راتبك، خطتك، وادخارك — كل شيء في مكان واحد.</string>
+    <string name="welcome_back">مرحباً بعودتك،</string>
+    <string name="setup_title">لنبدأ بإعداد راتبك</string>
+    <string name="setup_body">أدخل دخلك الشهري أولاً، ثم قسّمه على أيام الشهر.</string>
+    <string name="setup_button">أدخل دخلي</string>
+    <string name="monthly_income">الدخل الشهري</string>
+    <string name="spent_this_month">صُرف هذا الشهر</string>
+    <string name="remaining">المتبقي</string>
+    <string name="spent_today">صُرف اليوم</string>
+    <string name="daily_amount">المبلغ اليومي</string>
+    <string name="savings">الادخار</string>
+    <string name="savings_hint">هدف ادخارك لهذا الشهر.</string>
+    <string name="month_by_category">هذا الشهر حسب الفئة</string>
+    <string name="today_expenses">مصاريف اليوم</string>
+    <string name="add_expense">أضف مصروفاً</string>
+
+    <string name="income_title">الدخل الشهري</string>
+    <string name="income_hint">أدخل دخلك الشهري بأي عملة تريدها. يمكنك تغيير العملة في أي وقت.</string>
+    <string name="choose_currency">اختر العملة</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ ✓</string>
+
+    <string name="division_title">قسّم راتبك</string>
+    <string name="division_hint">اكتب المبلغ مباشرة للادخار والاحتياجات والتسوق. المبلغ اليومي هو ما يتبقى من دخلك. النسبة تظهر فقط كمؤشر صغير.</string>
+    <string name="needs">احتياجات</string>
+    <string name="shopping">تسوق</string>
+    <string name="daily_spending">المصروف اليومي</string>
+    <string name="daily_pool">مجموع المصروف اليومي للشهر</string>
+    <string name="days_in_month">عدد أيام هذا الشهر</string>
+    <string name="save_division">حفظ التقسيم</string>
+    <string name="apply_daily_to_planner">طبّق المبلغ اليومي على المخطط</string>
+    <string name="over_income_warning">تنبيه: مجموع الادخار والاحتياجات والتسوق أكبر من دخلك. قلّل أحد المبالغ.</string>
+
+    <string name="planner_title">مخطط الأيام</string>
+    <string name="planner_hint">خطط كم ستصرف في كل يوم من أيام الشهر. كوّش الأيام لتعمل عليها معاً، حدّد مبلغاً واحداً وطبّقه على كل الأيام دفعة واحدة، أو عدّل أي يوم بمفرده.</string>
+    <string name="suggested_daily">المبلغ اليومي المقترح</string>
+    <string name="amount_for_all_days">المبلغ لكل الأيام</string>
+    <string name="apply_all">تطبيق على الكل</string>
+    <string name="applied_all_days">تم التطبيق على كل أيام الشهر ✓</string>
+    <string name="use_division_daily">استخدم المبلغ اليومي من التقسيم</string>
+    <string name="distribute_remaining">وزّع الباقي بالتساوي</string>
+    <string name="planned">المخطط</string>
+    <string name="spent">المصروف</string>
+    <string name="year">السنة</string>
+    <string name="days">أيام</string>
+    <string name="color_legend">ألوان الأيام — نفس المبلغ، نفس اللون</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="delete_selected_days">حذف الأيام المحددة</string>
+    <string name="checked_days_count">الأيام المكوشاة</string>
+    <string name="locked">مقفّل</string>
+    <string name="edit">تعديل</string>
+    <string name="set_amount">تحديد المبلغ</string>
+    <string name="save_and_lock">احفظ وقفّل</string>
+
+    <string name="expenses_title">مصاريف اليوم</string>
+    <string name="today">اليوم</string>
+    <string name="category">الفئة</string>
+    <string name="selected_category">الفئة المختارة</string>
+    <string name="amount">المبلغ</string>
+    <string name="note_optional">ملاحظة (اختياري)</string>
+    <string name="expense_target_single">هذا المصروف سيضاف إلى:</string>
+    <string name="expense_target_checked">هذا المصروف سيضاف إلى هذه الأيام المكوشاة:</string>
+    <string name="select_all_today">تحديد كل مصاريف اليوم</string>
+    <string name="delete_selected">حذف المحدد</string>
+    <string name="selected_count">المحدد</string>
+    <string name="save_edit">حفظ التعديل</string>
+
+    <string name="cat_needs">احتياجات</string>
+    <string name="cat_breakfast">فطور</string>
+    <string name="cat_lunch">غداء</string>
+    <string name="cat_dinner">عشاء</string>
+    <string name="cat_shopping">تسوق</string>
+    <string name="cat_other">مصاريف أخرى</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="current_language">اللغة الحالية</string>
+    <string name="current_currency">العملة الحالية</string>
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_body">مدخراتي يعمل دون إنترنت تماماً. كل بياناتك محفوظة على جهازك فقط — بلا خوادم. تسجيل الدخول اختياري: يمكنك استعمال التطبيق كضيف، أو الدخول بالاسم والبريد الإلكتروني ليظهر اسمك في التطبيق.</string>
+    <string name="login_title">تسجيل الدخول (اختياري)</string>
+    <string name="login_hint">تسجيل الدخول غير إجباري. أكمل كضيف وتبقى كل الميزات مفتوحة.</string>
+    <string name="logged_in_as">مسجَّل باسم</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="name">الاسم</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="continue_as_guest">أو أكمل كضيف — بلا حساب.</string>
+    <string name="danger_zone">منطقة الخطر</string>
+    <string name="clear_this_month">مسح هذا الشهر فقط</string>
+    <string name="clear_month_confirm">حذف كل مصاريف وخطط هذا الشهر فقط؟</string>
+    <string name="reset_data">حذف كل بياناتي</string>
+    <string name="reset_confirm">هل أنت متأكد؟ سيتم حذف دخلك ومصاريفك وخططك من هذا الجهاز، لكل الأشهر والسنوات.</string>
+    <string name="yes_delete">نعم، احذف</string>
+    <string name="cancel">إلغاء</string>
+</resources>
