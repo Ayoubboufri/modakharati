@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+# Android
+local.properties
+*.iml
+.idea/
+# macOS / Windows
+.DS_Store
+Thumbs.db
+# Keystore - never commit signing keys
+*.jks
+*.keystore
